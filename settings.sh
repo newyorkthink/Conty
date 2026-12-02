@@ -72,7 +72,7 @@ PACKAGES=(
 	# vulkan_tools
 	vulkan-radeon vulkan-intel vulkan-icd-loader vulkan-mesa-layers vulkan-tools libvpl libvpl-tools
 	# utility_software_packages
-	dconf dconf-editor meld psensor speedcrunch qalculate-gtk kcolorchooser bleachbit peek filezilla
+	dconf dconf-editor psensor speedcrunch qalculate-gtk kcolorchooser bleachbit peek
 	# video_acceleration
 	libva libva-intel-driver vdpauinfo libvdpau libvdpau-va-gl
 	# debugging_tools

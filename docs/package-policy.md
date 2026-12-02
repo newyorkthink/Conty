@@ -25,6 +25,7 @@
 | `cython` | Python C 扩展编译工具，运行普通 Python 程序不需要（标准 `python` 保留） |
 | `dhclient` | 宿主机 DHCP 客户端守护进程，容器内无法接管网卡 |
 | `dhcpcd` | 宿主机 DHCP 守护进程，容器内无法接管网卡 |
+| `filezilla` | 改用独立 AppImage 打包，不再内置进 Conty |
 | `haskell-alsa-core` | Haskell 动态库，会拉入整套 GHC 运行时，桌面无需求 |
 | `haskell-alsa-mixer` | Haskell 动态库，会拉入整套 GHC 运行时，桌面无需求 |
 | `haskell-bzlib` | Haskell 动态库，会拉入整套 GHC 运行时，桌面无需求 |
@@ -51,6 +52,7 @@
 | `ipython` | Python 交互开发终端（标准 `python` 保留） |
 | `libvoikko` | 芬兰语拼写检查库 |
 | `mangohud` | 游戏 FPS 监控浮窗 |
+| `meld` | 无使用需求，避免后续同步误加回 |
 | `mkinitcpio-nfs-utils` | Arch 开机 initramfs 网络引导钩子，容器不引导内核 |
 | `netctl` | 宿主机网络管理服务，容器内无法接管网卡 |
 | `openbox` | 窗口管理器，容器内用不到 |
